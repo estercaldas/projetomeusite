@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tela de Cadastro</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <!-- Esquerda -->
+    <div class="left">
+      <div class="logo">&#9874; Usinas/Indústrias</div>
+      <div class="welcome">Crie sua conta no sistema de materiais ferrosos!</div>
+      <p class="text">Cadastre-se para começar a utilizar a plataforma.</p>
+    </div>
+
+    <!-- Direita -->
+    <div class="right">
+      <h2>Cadastro</h2>
+      {% if request.args.get('error') %}
+        <div style="color: red; margin-bottom: 15px; padding: 10px; background: #ffe6e6; border-radius: 5px;">
+          {{ request.args.get('error') }}
+        </div>
+      {% endif %}
+      <form method="POST" action="/cadastro" onsubmit="return registrar()">
+        <div class="input-box">
+      
+        <input type="text" id="nome" name="username" placeholder="Digite seu nome e sobrenome">
+      </div>
+
+      <div class="input-box">
+        <input type="password" id="senha" name= "password" placeholder="Digite sua senha">
+      </div>
+
+      <div class="input-box">
+        <input type="password" id="confirmarSenha"  name= "confirm_password" placeholder="Confirme sua senha">
+      </div>
+
+      <div class="options">
+         <a href="/login">Já possui cadastro?</a>
+      </div>
+
+      <div class="buttons">
+        <button type="submit" class="btn btn-login">Cadastrar</button>
+      </div>
+     </form>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='JS/cadastro.js') }}"></script>
+</body>
+</html>

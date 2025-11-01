@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Peso de Metais</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='calculadora.css') }}">
+</head>
+<body>
+    <header class="header-bg">
+        <div class="header-content">
+            <h1>Cálculo de Massa de Metais</h1>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Seleção de perfil -->
+        <div class="profile-selector">
+            <div class="profile-list">
+               <!-- <a href="/calculadora"> -->
+                    <div class="profile-item active" data-material="barra-quadrada">
+                    <i class="profile-icon fa-shape fas fa-square"></i>
+                    BARRA RETANGULAR / QUADRADA<br>CHAPA
+                    </div>
+                <!--</a>-->
+
+                
+                    <div class="profile-item" data-material="barra-redonda">
+                        <i class="profile-icon fa-shape fas fa-circle"></i>
+                    BARRA REDONDA
+                    </div>
+                
+
+                
+                    <div class="profile-item" data-material="tubo-retangular">
+                        <i class="profile-icon fa-shape fas fa-square"></i>
+                    TUBO RETANGULAR / QUADRADO<br>METALON
+                    </div>
+                
+
+                
+                    <div class="profile-item" data-material="tubo-redondo">
+                        <i class="profile-icon fa-shape fas fa-circle-notch"></i>
+                    TUBO REDONDO
+                    </div>
+                
+
+                
+                    <div class="profile-item" data-material="perfilL">
+                        <i class="profile-icon fa-shape fas fa-grip-lines-vertical"></i>
+                    PERFIL (CANTONEIRA) L
+                    </div>
+                
+
+                
+                    <div class="profile-item" data-material="vigau">
+                        <i class="profile-icon fa-shape fas fa-align-center"></i>
+                    PERFIL (VIGA) U
+                    </div>
+                
+
+                
+                    <div class="profile-item" data-material="vigai">
+                    <i class="profile-icon fa-shape fas fa-align-center"></i>
+                    PERFIL (VIGA) I
+                    </div>
+                
+            </div>
+        </div>
+
+        <!-- Área de entrada de dados -->
+        <div class="data-input-section">
+            <!-- Imagem do perfil -->
+            <div class="profile-image-container">
+                <img src="{{url_for('static', filename='img/barra-quadrada.webp')}}">
+               <!-- <div class="label-e">Espessura</div>
+                <div class="label-l">Largura</div>
+                <div class="label-c">Comprimento</div>-->
+            </div>
+
+            
+
+            <!-- Campos de entrada -->
+            <div class="input-fields">
+                <div class="input-group">
+                    <label class="input-label" id="label-espessura">
+                        Espessura (mm)
+                    </label>
+                    <input type="number" class="input-box" id="espessura" placeholder="Ex: 10">
+                </div>
+
+                <div class="input-group">
+                    <label class="input-label" id="label-largura">
+                        Largura (mm)
+                    </label>
+                    <input type="number" class="input-box" id="largura" placeholder="Ex: 50">
+                </div>
+
+                <div class="input-group">
+                    <label class="input-label">
+                        Comprimento (mm)
+                    </label>
+                    <input type="number" class="input-box" id="comprimento" placeholder="Ex: 1000">
+                </div>
+
+                <div class="input-group">
+                    <label class="input-label">
+                        Altura (mm)
+                    </label>
+                    <input type="number" class="input-box" id="altura" placeholder="Não se aplica" disabled>
+                </div>
+
+                <div class="input-group">
+                    <label class="input-label">
+                        Aba (mm)
+                    </label>
+                    <input type="number" class="input-box" id="aba" placeholder="Não Aplicável" disabled>
+                </div>
+
+                <div class="input-group">                    
+                    <label class="input-label" for="tipo-de-material">
+                        Tipo de Material
+                    </label>
+                    <!-- <input list="tipo-de-material" class="input-box" id="tipo-de-material" name="tipo de material">-->
+                    <select id="tipo-de-material" class="input-box" name="tipo de material">
+                    <option value="SAE1020 (7,85g/cm³)">SAE1020 (7,85g/cm³)</option>
+                    <option value="SAE1045 (7,87g/cm³)">SAE1045 (7,87g/cm³)</option>
+                    <option value="ASTM A36 (7,85g/cm³)">ASTM A36 (7,85g/cm³)</option>
+                    </select>
+
+                </div>
+
+                <div class="result-group">
+                    <div class="result-label">Peso por peça</div>
+                    <div class="result-value" id="peso-resultado">0 kg</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='JS/index.js') }}"></script>
+    <script src="{{ url_for('static', filename='JS/alternando.js') }}"></script>
+</body>
+</html>

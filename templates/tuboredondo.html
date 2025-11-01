@@ -1,0 +1,68 @@
+ <!-- Área de entrada de dados -->
+        <div class="data-input-section">
+            <!-- Imagem do perfil -->
+            <div class="profile-image-container">
+                <img src="../static/barra-quadrada.webp" alt="Barra Retangular">
+               <!-- <div class="label-e">Espessura</div>
+                <div class="label-l">Largura</div>
+                <div class="label-c">Comprimento</div>-->
+            </div>
+
+
+<!-- Campos de entrada -->
+            <div class="input-fields">
+                <div class="input-group">
+                    <label class="input-label" id="label-espessura">
+                        Espessura (mm)
+                    </label>
+                    <input type="number" class="input-box" id="espessura" placeholder="Ex: 10">
+                </div>
+
+                <div class="input-group">
+                    <label class="input-label" id="label-largura">
+                        Largura (mm)
+                    </label>
+                    <input type="number" class="input-box" id="largura" placeholder="Ex: 50">
+                </div>
+
+                <div class="input-group">
+                    <label class="input-label">
+                        Comprimento (mm)
+                    </label>
+                    <input type="number" class="input-box" id="comprimento" placeholder="Ex: 1000">
+                </div>
+
+                <div class="input-group">
+                    <label class="input-label">
+                        Altura (mm)
+                    </label>
+                    <input type="number" class="input-box" id="altura" placeholder="Não se aplica" disabled>
+                </div>
+
+                <div class="input-group">
+                    <label class="input-label">
+                        Aba (mm)
+                    </label>
+                    <input type="number" class="input-box" id="aba" placeholder="Não Aplicável" disabled>
+                </div>
+
+                <div class="input-group">                    
+                    <label class="input-label" for="tipo-de-material">
+                        Tipo de Material
+                    </label>
+                    <!-- <input list="tipo-de-material" class="input-box" id="tipo-de-material" name="tipo de material">-->
+                    <select id="tipo-de-material" class="input-box" name="tipo de material">
+                    <option value="SAE1020 (7,85g/cm³)">SAE1020 (7,85g/cm³)</option>
+                    <option value="SAE1045 (7,87g/cm³)">SAE1045 (7,87g/cm³)</option>
+                    <option value="ASTM A36 (7,85g/cm³)">ASTM A36 (7,85g/cm³)</option>
+                    </select>
+
+                </div>
+
+                <div class="result-group">
+                    <div class="result-label">Peso por peça</div>
+                    <div class="result-value" id="peso-resultado">0 kg</div>
+                </div>
+            </div>
+        </div>
+    </div>

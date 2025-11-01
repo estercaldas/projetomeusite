@@ -1,0 +1,160 @@
+
+
+:root {
+  --cor1: #021024;
+  --cor2: #052659;
+  --cor3: #5483B3;
+  --cor4: #7DA0CA;
+  --cor5: #C1E8FF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, var(--cor1), var(--cor2));
+}
+
+.container {
+  display: flex;
+  width: 900px;
+  max-width: 95%;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  background: white;
+}
+
+/* Lado esquerdo */
+.left {
+  flex: 1;
+  padding: 50px;
+  background: linear-gradient(160deg, var(--cor2), var(--cor3));
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.welcome {
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.text {
+  font-size: 15px;
+  color: var(--cor5);
+}
+
+/* Lado direito */
+.right {
+  flex: 1;
+  padding: 50px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.right h2 {
+  margin-bottom: 25px;
+  color: var(--cor2);
+}
+
+.input-box {
+  margin-bottom: 20px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid var(--cor3);
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.options a {
+  text-decoration: none;
+  color: var(--cor3);
+}
+
+.options a:hover {
+  color: var(--cor4);
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-login {
+  background: linear-gradient(90deg, var(--cor3), var(--cor4));
+  color: white;
+}
+
+.btn-login:hover {
+  transform: scale(1.05);
+}
+
+.btn-signup {
+  background: transparent;
+  border: 2px solid var(--cor3);
+  color: var(--cor2);
+}
+
+.btn-signup:hover {
+  background: var(--cor5);
+}
+
+/* Redes sociais */
+.social {
+  margin-top: 30px;
+  font-size: 14px;
+  color: var(--cor2);
+}
+
+.social a {
+  margin-left: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  color: var(--cor3);
+}
+
+.social a:hover {
+  color: var(--cor4);
+
+}
